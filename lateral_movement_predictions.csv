@@ -1,0 +1,5 @@
+user_id,anomaly_type,severity_score,predicted_path,traversal_cost,hops,detection_probability,risk_level
+EMP004,Departing employee sweep,100.0,User Workstation → Dev Server → Admin Database,16.82,2,0.82,"MEDIUM — Moderate detection coverage, path is viable"
+EMP006,Off-hour exfiltration,98.7,User Workstation → Dev Server → Admin Database,17.04,2,0.82,"MEDIUM — Moderate detection coverage, path is viable"
+EMP005,,43.4,User Workstation → Dev Server → Admin Database,26.34,2,0.82,"MEDIUM — Moderate detection coverage, path is viable"
+EMP008,Incremental exfiltration,40.4,User Workstation → Dev Server → Admin Database,26.85,2,0.82,"MEDIUM — Moderate detection coverage, path is viable"
